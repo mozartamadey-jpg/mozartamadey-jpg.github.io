@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="24" viewBox="0 0 144 24">
+  <defs>
+    <path id="petal" d="M0-2 0-10M-3-9 0-6 3-9M-2-4-6-4-6-7M2-4 6-4 6-7"/>
+    <g id="flower">
+      <use href="#petal"/><use href="#petal" transform="rotate(90)"/>
+      <use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(270)"/>
+      <path d="M0-3 3 0 0 3-3 0Z" fill="#ad1618"/>
+    </g>
+    <g id="thread">
+      <path d="M0 12 10 2 20 12 10 22 0 12 M20 12 26 6 29 9 26 12 29 15 26 18 20 12
+               M72 12 62 2 52 12 62 22 72 12 M52 12 46 6 43 9 46 12 43 15 46 18 52 12"/>
+      <path d="M6 12 10 8 14 12 10 16Z M58 12 62 8 66 12 62 16Z"/>
+      <path d="M15 3 19 7 23 3 M15 21 19 17 23 21 M49 3 53 7 57 3 M49 21 53 17 57 21" stroke="#cf5445"/>
+      <use href="#flower" transform="translate(36 12)"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#ae171a" stroke-width="1.65" stroke-linejoin="miter" stroke-linecap="square">
+    <use href="#thread"/><use href="#thread" x="72"/>
+    <path d="M-3 9 3 15 M-3 15 3 9 M69 9 75 15 M69 15 75 9 M141 9 147 15 M141 15 147 9" />
+  </g>
+</svg>
